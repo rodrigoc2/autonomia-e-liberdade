@@ -41,3 +41,7 @@
 .perfis h3{font-size:clamp(1.75rem,3vw,3rem);line-height:1.1;letter-spacing:-.04em;margin:8px 0 20px}
 .perfis article a{font-size:.9rem}.credits a{text-decoration-color:#88979b}
 @media(max-width:680px){.perfis article{display:block}.perfis img{margin-bottom:20px}}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
