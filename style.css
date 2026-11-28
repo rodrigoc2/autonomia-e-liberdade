@@ -50,3 +50,5 @@
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
 }
+
+.links a{display:inline-flex;align-items:center;gap:.4em}.social-icon{flex:none;opacity:.8}.social-andre{margin-top:14px}
