@@ -52,3 +52,7 @@
 }
 
 .links a{display:inline-flex;align-items:center;gap:.4em}.social-icon{flex:none;opacity:.8}.social-andre{margin-top:14px}
+
+.editorial>.sumario{grid-column:1/-1;max-width:none;border-top:1px solid var(--rule);padding-top:24px}
+.sumario h3{font-size:1.6rem;margin:0 0 16px}.sumario ol{columns:2;column-gap:4rem;padding-left:2.2rem;margin:0}.sumario li{break-inside:avoid;padding:6px 0 6px .35rem}.sumario li::marker{color:var(--blue);font-weight:600}
+@media(max-width:680px){.sumario ol{columns:1}}
