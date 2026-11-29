@@ -92,3 +92,47 @@ html { scroll-padding-top:7rem; }.hero,.editorial,.author{grid-template-columns:
 .editorial>.sumario{grid-column:1/-1;max-width:none;border-top:1px solid var(--rule);padding-top:24px}
 .sumario h3{font-size:1.6rem;margin:0 0 16px}.sumario ol{columns:2;column-gap:4rem;padding-left:2.2rem;margin:0}.sumario li{break-inside:avoid;padding:6px 0 6px .35rem}.sumario li::marker{color:var(--blue);font-weight:600}
 @media(max-width:680px){.sumario ol{columns:1}}
+
+#album {
+  box-sizing: border-box;
+  width: 100vw;
+  height: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: white;
+  background: #111a20;
+}
+#album::backdrop { background: #111a20; }
+html:has(#album[open]) { overflow: hidden; }
+.album-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 54px 0;
+  object-fit: contain;
+}
+#album button {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 1px solid #ffffff70;
+  border-radius: 50%;
+  background: #121a20d9;
+  color: white;
+  font: 32px/1 Arial, sans-serif;
+  cursor: pointer;
+}
+#album button:focus-visible { outline: 3px solid white; }
+.album-prev, .album-next { top: 50%; transform: translateY(-50%); }
+.album-prev { left: max(8px, env(safe-area-inset-left)); }
+.album-next, .album-close { right: max(8px, env(safe-area-inset-right)); }
+.album-close { top: max(6px, env(safe-area-inset-top)); }
+.album-count { position: absolute; bottom: max(12px, env(safe-area-inset-bottom)); width: 100%; text-align: center; }
